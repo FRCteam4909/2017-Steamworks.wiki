@@ -23,9 +23,11 @@
 ### Opening Mechanism
 - Vision Alignment for Gear Placement
 - Manual Open of Loader Mechanism
+
 ### Closing Mechanism
 - Auto Close of Loader Mechanism 
 - Manual Close of Loader Mechanism
+
 ### Communication Mechanism
 - LEDs (manual buttons)
 
