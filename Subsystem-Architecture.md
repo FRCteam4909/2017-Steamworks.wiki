@@ -26,6 +26,8 @@
 ### Closing Mechanism
 - Auto Close of Loader Mechanism 
 - Manual Close of Loader Mechanism
+### Communication Mechanism
+- LEDs (manual buttons)
 
 # Intake
 ### Down/On Position
