@@ -1,1 +1,1 @@
-Welcome to the 2017-Steamworks1 wiki!
+Welcome to the 2017-Steamworks wiki!
