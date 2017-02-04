@@ -27,6 +27,7 @@
 ### Closing Mechanism
 - Auto Close of Loader Mechanism 
 - Manual Close of Loader Mechanism
+- Manual Catching Position
 
 ### Communication Mechanism
 - LEDs (manual buttons)
