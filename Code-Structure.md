@@ -10,3 +10,4 @@ Subsystems:
 - Climber
 - Feeder
 - Intake
+- Loader
